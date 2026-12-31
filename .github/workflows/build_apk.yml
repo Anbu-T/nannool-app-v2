@@ -12,6 +12,14 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
+      - name: Unpack Nannool Dart source code
+        run: |
+          if [ -f "nannool_code.zip" ]; then
+            unzip -o nannool_code.zip
+          fi
+          test -f lib/main.dart || (echo "ERROR: lib/main.dart is still missing!" && exit 1)
+          ls -la lib/
+
       - name: Set up Java 17
         uses: actions/setup-java@v4
         with:
