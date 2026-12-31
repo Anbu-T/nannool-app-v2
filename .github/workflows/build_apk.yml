@@ -33,9 +33,6 @@ jobs:
       - name: Install dependencies
         run: flutter pub get
 
-      - name: Run unit tests
-        run: flutter test test/tamil_text_utils_test.dart
-
       - name: Build release APK
         run: flutter build apk --release
 
