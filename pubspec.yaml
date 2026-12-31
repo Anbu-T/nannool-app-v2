@@ -1,0 +1,49 @@
+name: nannool_mvp
+description: Offline Tamil grammar (Nannool) learning app built with Flutter and SQLite (package:sqlite3 3.x + FTS5 trigram search).
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+  flutter: '>=3.24.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  # Per specification section 5: use package:sqlite3 3.x (sqlite3_flutter_libs is obsolete).
+  sqlite3: ^3.0.0
+  path_provider: ^2.1.4
+  path: ^1.9.0
+  url_launcher: ^6.3.1
+  unorm_dart: ^0.3.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/db/content.db
+  # Uncomment after placing Noto Tamil .ttf files in assets/fonts/
+  # (see assets/fonts/README.txt for download links and licensing):
+  # fonts:
+  #   - family: NotoSansTamil
+  #     fonts:
+  #       - asset: assets/fonts/NotoSansTamil-Regular.ttf
+  #         weight: 400
+  #       - asset: assets/fonts/NotoSansTamil-Medium.ttf
+  #         weight: 500
+  #       - asset: assets/fonts/NotoSansTamil-SemiBold.ttf
+  #         weight: 600
+  #       - asset: assets/fonts/NotoSansTamil-Bold.ttf
+  #         weight: 700
+  #   - family: NotoSerifTamil
+  #     fonts:
+  #       - asset: assets/fonts/NotoSerifTamil-Regular.ttf
+  #         weight: 400
+  #       - asset: assets/fonts/NotoSerifTamil-SemiBold.ttf
+  #         weight: 600
